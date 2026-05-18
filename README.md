@@ -19,9 +19,8 @@
 - **后端框架**：Spring Boot、Spring Web、Spring Security
 - **认证鉴权**：JWT
 - **数据库**：MySQL、Redis
+- **持久层**：Spring Data JPA
 - **向量检索**：Milvus
-- **消息队列**：RabbitMQ
-- **ORM**：MyBatis-Plus
 - **并发与容错**：Redisson、熔断器、指数退避重试、健康检测
 - **大模型调用**：OpenAI API
 - **工具库**：Lombok、Jackson、Maven
